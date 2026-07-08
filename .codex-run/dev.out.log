@@ -1,0 +1,84 @@
+
+> gemini-rag-chatbot@0.1.0 dev
+> node ./node_modules/concurrently/dist/bin/concurrently.js "npm run dev:backend" "npm run dev:frontend"
+
+[0] 
+[0] > gemini-rag-chatbot@0.1.0 dev:backend
+[0] > cd backend && .\.venv\Scripts\python.exe -m uvicorn app.main:app --reload --port 8000
+[0] 
+[1] 
+[1] > gemini-rag-chatbot@0.1.0 dev:frontend
+[1] > cd frontend && node ./node_modules/vite/bin/vite.js
+[1] 
+[0] INFO:     Will watch for changes in these directories: ['D:\\learning\\AI-Q&A\\backend']
+[1] 
+[1]   [32m[1mVITE[22m v7.3.5[39m  [2mready in [0m[1m682[22m[2m[0m ms[22m
+[1] 
+[1]   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[1] [2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[0] Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[0] Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[0] INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+[0] INFO:     Started reloader process [11144] using WatchFiles
+[0] Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[0] Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[0] INFO:     Started server process [14048]
+[0] INFO:     Waiting for application startup.
+[0] INFO:     Application startup complete.
+[0] INFO:     127.0.0.1:54160 - "GET /api/health HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:54162 - "GET /api/health HTTP/1.1" 200 OK
+[1] [2m7:59:05 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /src/components/DocumentRow.jsx[22m
+[0] Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[0] Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[0] INFO:     127.0.0.1:63303 - "DELETE /api/documents HTTP/1.1" 200 OK
+[0] Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[0] Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[0] INFO:     127.0.0.1:53066 - "POST /api/documents/reindex HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:56092 - "GET /api/health HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:56095 - "GET /api/health HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:56098 - "GET /api/health HTTP/1.1" 200 OK
+[0] Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[0] Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[0] INFO:     127.0.0.1:50169 - "POST /api/documents/reindex HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:63624 - "GET /api/health HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:63626 - "GET /api/health HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:63635 - "POST /api/documents/text HTTP/1.1" 200 OK
+[1] [2m8:02:37 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles.css, /src/components/DocumentRow.jsx[22m
+[0] INFO:     127.0.0.1:65215 - "GET /api/health HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:65217 - "GET /api/health HTTP/1.1" 200 OK
+[0] Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[0] Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[0] INFO:     127.0.0.1:54692 - "DELETE /api/documents HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:59091 - "GET /api/health HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:59954 - "GET /api/health HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:59956 - "GET /api/health HTTP/1.1" 200 OK
+[0] WARNING:  WatchFiles detected changes in 'app\rag\engine.py'. Reloading...
+[0]  
+[1] [2m8:05:26 am[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/App.jsx, /src/styles.css[22m
+Terminate batch job (Y/N)? 
+[1] Terminate batch job (Y/N)? 
+[0] Terminate batch job (Y/N)? INFO:     Shutting down
+[0] INFO:     Waiting for application shutdown.
+[0] INFO:     Application shutdown complete.
+[0] INFO:     Finished server process [14048]
+[1] npm run dev:frontend exited with code 1
+[0] Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[0] Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[0] INFO:     Started server process [20580]
+[0] INFO:     Waiting for application startup.
+[0] INFO:     Application startup complete.
+[0] INFO:     127.0.0.1:51532 - "GET /api/health HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:50671 - "GET /api/health HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:50673 - "GET /api/health HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:62482 - "POST /api/documents/text HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:62487 - "GET /api/health HTTP/1.1" 200 OK
+[0] Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[0] Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[0] INFO:     127.0.0.1:49677 - "DELETE /api/documents HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:49684 - "GET /api/health HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:54893 - "GET /api/health HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:54895 - "GET /api/health HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:56247 - "GET /api/health HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:56249 - "GET /api/health HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:52434 - "GET /api/health HTTP/1.1" 200 OK
+[0] INFO:     127.0.0.1:52436 - "GET /api/health HTTP/1.1" 200 OK
